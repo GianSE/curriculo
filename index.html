@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gian Pedro Rodrigues — Currículo</title>
+  <meta name="description" content="Currículo profissional de Gian Pedro Rodrigues — Engenharia de Computação, Análise de Dados e Desenvolvimento Full Stack." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barra de controles (não aparece na impressão) -->
+  <div class="toolbar no-print">
+    <div class="toolbar-group" role="group" aria-label="Idioma">
+      <button class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+      <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <div class="toolbar-group">
+      <button id="theme-toggle" class="icon-btn" title="Alternar tema" aria-label="Alternar tema claro/escuro">
+        <span class="theme-icon">🌙</span>
+      </button>
+      <button id="print-btn" class="icon-btn" title="Imprimir / salvar PDF" aria-label="Imprimir ou salvar como PDF">
+        <span>⬇ <span data-i18n="print">PDF</span></span>
+      </button>
+    </div>
+  </div>
+
+  <main class="resume" id="resume">
+    <!-- Cabeçalho -->
+    <header class="header">
+      <h1 class="name">Gian Pedro Rodrigues</h1>
+      <p class="tagline" data-i18n="tagline"></p>
+      <ul class="contacts">
+        <li><a href="mailto:gianpedrodev@gmail.com">gianpedrodev@gmail.com</a></li>
+        <li><span data-i18n="phone"></span></li>
+        <li><a href="https://github.com/GianSE" target="_blank" rel="noopener">github.com/GianSE</a></li>
+        <li><a href="https://www.linkedin.com/in/gian-pedro-rodrigues-3b6a44259/" target="_blank" rel="noopener">linkedin.com/in/gian-pedro-rodrigues</a></li>
+      </ul>
+    </header>
+
+    <!-- Conteúdo gerado dinamicamente conforme o idioma -->
+    <div id="content"></div>
+  </main>
+
+  <footer class="page-footer no-print">
+    <p>© <span id="year"></span> Gian Pedro Rodrigues</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
